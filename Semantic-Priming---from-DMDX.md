@@ -1,5 +1,7 @@
 ```
-Stack -> Feedback `Response: %0.0 s` LastCard.ResponseTime
+Stack
+  -> Feedback `Response: %0.0 s` LastCard.ResponseTime
+
   - InfoCard `Press the space bar to begin.`
   - InfoCard `Press the **yes** button, if<br />the letter string forms a **word**`
   - InfoCard `Press the **no** button, if<br />the later string does _not_ form a **word**`
