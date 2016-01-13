@@ -1,5 +1,5 @@
 ```
-Stack
+Stack -> Feedback `Response: %0.0 s` LastCard.ResponseTime
   - InfoCard `Press the space bar to begin.`
   - InfoCard `Press the **yes** button, if<br />the letter string forms a **word**`
   - InfoCard `Press the **no** button, if<br />the later string does _not_ form a **word**`
@@ -56,9 +56,9 @@ Stack
   - InfoCard `Thank you, that's the end.`
 
 Macro MaskedPrime Prime Target CorrectAnswer
- Sequence -> Duration 600 ms
-  - TextCard `⛩` -> Blank
-  - TextCard Prime -> Duration 300 ms -> Blank -> Duration 200 ms
-  - Tic -> TextCard Target
-  - Expecting YesNoAnswer CorrectAnswer
+  Sequence -> Duration 600 ms
+    - TextCard `⛩` -> Blank
+    - TextCard Prime -> Duration 300 ms -> Blank -> Duration 200 ms
+    - Tic -> TextCard Target
+    - Expecting YesNoAnswer CorrectAnswer
 ```
