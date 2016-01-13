@@ -40,17 +40,19 @@ TextCard `Rose` -> Color Red -> Opacity 0.5
 Position :: Card -> PositionValue -> Card
 PositionValue :: [AbsolutePosition] | [RelativePosition]
 AbsolutePosition :: X | Y | XY
-X :: HalfPercentage
-Y :: HalfPercentage
-XY :: HalfPercentage -> HalfPercentage
+X :: Percentage
+Y :: Percentage
+XY :: Percentage -> Percentage
 RelativePosition :: Top | Center | Bottom | Left | Middle | Right
 ```
 
 Adjusts the display location for a card. Normally the cards are drawn with their content centered on the screen, but by using the `Position` behavior that can be chosen explicitly.
 
-The `X` and `Y` positions indicate the percentage of the display width and height, respectively, at which to draw the card's contents, as measured from the center of the display. These values range from `-0.5` to `0.5` where `XY -0.5 -0.5` is the point at the top left corner of the display and `XY 0.5 0.5` is the point at the bottom right corner of the display. `XY` is shorthand for writing `Position X x -> Position Y y`.
+The `X` and `Y` positions indicate the percentage of the display width and height, respectively, at which to draw the card's contents, as measured from the center of the display. These values range from `-1` to `1` where `XY -1 -1` is the point at the top left corner of the display and `XY 1 1` is the point at the bottom right corner of the display. `XY` is shorthand for writing `Position X x -> Position Y y`.
 
 Relative positions are approximately equal to setting the absolute positions for a fixed set of points, but differ when multiple cards are set to the same value. With the absolute positioning, the subsequent cards will be overlaid on top of one another. With relative positioning, however, a heuristic determines where to place the sequence of cards so that none overlap yet they are as close to the desired position as possible.
+
+Positions are composable. The values for each successive position behavior scale to the maximum distance for the previous level. That is, `Card -> Position X -0.5 -> Position X 0.5` is equivalent to writing `Card -> Position -0.25`
 
 ```
 CombinedCard
