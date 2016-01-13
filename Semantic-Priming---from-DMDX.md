@@ -1,9 +1,9 @@
 ```
 Stack
-  - TextCard `Press the space bar to begin.`
-  - TextCard `Press the **yes** button, if<br />the letter string forms a **word**`
-  - TextCard `Press the **no** button, if<br />the later string does _not_ form a **word**`
-  - TextCard `The following are for practice.`
+  - InfoCard `Press the space bar to begin.`
+  - InfoCard `Press the **yes** button, if<br />the letter string forms a **word**`
+  - InfoCard `Press the **no** button, if<br />the later string does _not_ form a **word**`
+  - InfoCard `The following are for practice.`
 
   - Sequence[ MaskedPrime ]
     - `fine` `EDUL` No
@@ -17,7 +17,7 @@ Stack
     - `prince` `REFUND` Yes
     - `center` `DISPUN` No
 
-  - TextCard `Practice over. Please continue.`
+  - InfoCard `Practice over. Please continue.`
 
   - Shuffle Sequence[ MaskedPrime ]
     - `slow` `FAST` Yes
@@ -53,7 +53,7 @@ Stack
     - `lie` `NUD` No
     - `sense` `BLICTER` No
 
-  - TextCard `Thank you, that's the end.`
+  - InfoCard `Thank you, that's the end.`
 
 Macro MaskedPrime Prime Target CorrectAnswer
  Sequence -> Duration 600 ms
